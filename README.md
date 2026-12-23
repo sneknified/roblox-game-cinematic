@@ -15,6 +15,13 @@ A Claude Code plugin that films your Roblox game and cuts the video. You say *"m
 
 You need [Claude Code](https://claude.com/claude-code), Roblox Studio with its MCP server connected, `ffmpeg`, and Python 3 with `numpy` and `pillow`. Not sure? Claude runs `scripts/studio.py` first: it says what is missing and how to get it.
 
+## Or: three skills in one zip
+Rather have loose skills than a plugin? Download [roblox-skills.zip](https://github.com/sneknified/roblox-game-cinematic/releases/latest/download/roblox-skills.zip) and drop the folders into your `.claude/skills` folder. The steps are in the zip.
+
+- **roblox-game-cinematic**: the same as this plugin, so take one or the other
+- **own-vfx-art**: replaces borrowed effect pictures with your own that look the same, and lists everything in your game that others uploaded
+- **roblox-launch-check**: everything before you press Publish: page, questionnaire, risky words, settings
+
 ## Try
 - "Make a cinematic of my game for TikTok"
 - "Make a video for my Roblox page"
