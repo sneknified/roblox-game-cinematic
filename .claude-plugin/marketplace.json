@@ -1,0 +1,16 @@
+{
+  "name": "roblox-game-cinematic",
+  "owner": {
+    "name": "Snek"
+  },
+  "metadata": {
+    "description": "Cinematic videos of Roblox games"
+  },
+  "plugins": [
+    {
+      "name": "roblox-game-cinematic",
+      "source": "./",
+      "description": "Films and cuts short videos of a Roblox game straight from Roblox Studio: cinematic TikToks, Shorts and Reels, and gameplay videos that fit Roblox's own page rules. Plus a plan to post them for free."
+    }
+  ]
+}
